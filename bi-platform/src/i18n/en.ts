@@ -22,7 +22,7 @@ const en = {
   ...pilot,
   ...home,
   ...fix,
-  'app.name': 'Excel Insights',
+  'app.name': 'CoreSign',
   'app.tagline': 'Business insights from your Excel files',
   'nav.home': 'Home', 'nav.import': 'Import', 'nav.insights': 'Insights', 'nav.history': 'History', 'nav.settings': 'Settings',
   'lang.label': 'Language',

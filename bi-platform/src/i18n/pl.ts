@@ -23,7 +23,7 @@ const pl: Messages = {
   ...pilot,
   ...home,
   ...fix,
-  'app.name': 'Excel Insights',
+  'app.name': 'CoreSign',
   'app.tagline': 'Wnioski biznesowe z Twoich plików Excel',
   'nav.home': 'Start', 'nav.import': 'Import', 'nav.insights': 'Wnioski', 'nav.history': 'Historia', 'nav.settings': 'Ustawienia',
   'lang.label': 'Język',

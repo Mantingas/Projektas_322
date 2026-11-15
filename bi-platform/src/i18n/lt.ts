@@ -23,7 +23,7 @@ const lt: Messages = {
   ...pilot,
   ...home,
   ...fix,
-  'app.name': 'Excel įžvalgos',
+  'app.name': 'CoreSign',
   'app.tagline': 'Verslo įžvalgos iš jūsų Excel failų',
   'nav.home': 'Pradžia', 'nav.import': 'Importas', 'nav.insights': 'Įžvalgos', 'nav.history': 'Istorija', 'nav.settings': 'Nustatymai',
   'lang.label': 'Kalba',
